@@ -1,0 +1,12 @@
+# Local settings
+build.env
+
+# Build output
+build/
+dist/
+
+# Scratch folder for temporary files
+temp/
+
+# Third-party tools: download separately (see build.env.example)
+tools/
